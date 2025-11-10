@@ -1,0 +1,31 @@
+# Virtual environments
+../.venv/
+venv/
+env/
+
+# Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+
+# Environments
+.env
+*.env
+.env.*
+
+# Static / media (если будут)
+staticfiles/
+media/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# PyCharm
+*.iml
